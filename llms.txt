@@ -15,7 +15,8 @@
 - ¿Incluye soporte después de publicar? Configuración inicial y revisión básica incluidas; mantenimiento continuo es un servicio adicional.
 
 ## Páginas
-- Sitio principal: https://wsit.netlify.app/
+- Página de esta promoción: https://promo.worksolutionsit.com/
+- Sitio principal de Work Solutions IT: https://worksolutionsit.com/
 
 ## Contacto
 - WhatsApp: +593 96 906 9585
